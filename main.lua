@@ -75,3 +75,6 @@ elseif game.PlaceId == 606849621 then -- Jailbreak
 elseif game.PlaceId == 116884863643647 then -- Realistic Hunting
    loadstring(game:HttpGet("https://luadefender.xyz/v4/scripts/43855606-3420-41bb-9ddc-e7520f75abe7.lua"))()
 end
+elseif game.PlaceId == 185655149 then -- Welcome to Bloxburg
+   loadstring(game:HttpGet("https://luadefender.xyz/v4/scripts/fbc27bcd-eb60-44b4-88d7-9be039283819.lua"))()
+end
